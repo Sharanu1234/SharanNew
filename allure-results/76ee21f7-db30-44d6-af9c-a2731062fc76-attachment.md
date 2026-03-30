@@ -1,0 +1,103 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - link "About" [ref=e4] [cursor=pointer]:
+      - /url: https://about.google/?fg=1&utm_source=google-IN&utm_medium=referral&utm_campaign=hp-header
+    - link "Store" [ref=e5] [cursor=pointer]:
+      - /url: https://store.google.com/IN?utm_source=hp_header&utm_medium=google_ooo&utm_campaign=GS100042&hl=en-IN
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - link "Gmail" [ref=e10] [cursor=pointer]:
+          - /url: https://mail.google.com/mail/&ogbl
+        - link "Search for Images" [ref=e12] [cursor=pointer]:
+          - /url: https://www.google.com/imghp?hl=en&ogbl
+          - text: Images
+      - button "Google apps" [ref=e15] [cursor=pointer]:
+        - img [ref=e16]
+      - link "Sign in" [ref=e20] [cursor=pointer]:
+        - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/&ec=futura_exp_og_so_72776762_e
+  - img "Google" [ref=e23]
+  - search [ref=e31]:
+    - generic [ref=e33]:
+      - generic [ref=e35]:
+        - button "Upload files or images" [ref=e37] [cursor=pointer]:
+          - img [ref=e39]
+        - combobox "Search" [expanded] [active] [ref=e42]:
+          - text: Manual Testing
+          - listbox [ref=e44]:
+            - option "manual testing interview questions" [ref=e48]:
+              - generic [ref=e49]: manual testing interview questions
+            - option "manual testing" [ref=e53]:
+              - generic [ref=e54]: manual testing
+            - option "manual testing jobs in bangalore" [ref=e58]:
+              - generic [ref=e59]: manual testing jobs in bangalore
+            - option "manual testing interview questions for experienced" [ref=e63]:
+              - generic [ref=e64]: manual testing interview questions for experienced
+            - option "manual testing jobs" [ref=e68]:
+              - generic [ref=e69]: manual testing jobs
+            - option "manual testing tools" [ref=e73]:
+              - generic [ref=e74]: manual testing tools
+            - option "manual testing openings in bangalore" [ref=e78]:
+              - generic [ref=e79]: manual testing openings in bangalore
+            - option "manual testing course" [ref=e83]:
+              - generic [ref=e84]: manual testing course
+            - option "manual testing jobs in bangalore for freshers" [ref=e88]:
+              - generic [ref=e89]: manual testing jobs in bangalore for freshers
+            - option "manual testing tutorial" [ref=e93]:
+              - generic [ref=e94]: manual testing tutorial
+        - generic [ref=e95]:
+          - button "Clear" [ref=e97] [cursor=pointer]:
+            - img [ref=e99]
+          - link "AI Mode" [ref=e101] [cursor=pointer]:
+            - generic [ref=e103]:
+              - img [ref=e105]
+              - generic [ref=e112]: AI Mode
+      - generic [ref=e113]:
+        - generic [ref=e117]:
+          - button "Google Search" [ref=e118] [cursor=pointer]
+          - button "I'm Feeling Lucky" [ref=e119] [cursor=pointer]
+        - button "Report inappropriate predictions" [ref=e120] [cursor=pointer]:
+          - generic [ref=e121]: Report inappropriate predictions
+      - generic [ref=e123]:
+        - button "Google Search" [ref=e124] [cursor=pointer]
+        - button "I'm Feeling Lucky" [ref=e125] [cursor=pointer]
+  - generic [ref=e128]:
+    - text: "Google offered in:"
+    - link "हिन्दी" [ref=e129] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_Bw8FivvEqC23-V6sy_q9Pm0HJaM%3D&hl=hi&source=homepage&sa=X&ved=0ahUKEwiMg8TbuseTAxVDUGcHHdBlKrsQ2ZgBCCA
+    - link "বাংলা" [ref=e130] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_Bw8FivvEqC23-V6sy_q9Pm0HJaM%3D&hl=bn&source=homepage&sa=X&ved=0ahUKEwiMg8TbuseTAxVDUGcHHdBlKrsQ2ZgBCCE
+    - link "తెలుగు" [ref=e131] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_Bw8FivvEqC23-V6sy_q9Pm0HJaM%3D&hl=te&source=homepage&sa=X&ved=0ahUKEwiMg8TbuseTAxVDUGcHHdBlKrsQ2ZgBCCI
+    - link "मराठी" [ref=e132] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_Bw8FivvEqC23-V6sy_q9Pm0HJaM%3D&hl=mr&source=homepage&sa=X&ved=0ahUKEwiMg8TbuseTAxVDUGcHHdBlKrsQ2ZgBCCM
+    - link "தமிழ்" [ref=e133] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_Bw8FivvEqC23-V6sy_q9Pm0HJaM%3D&hl=ta&source=homepage&sa=X&ved=0ahUKEwiMg8TbuseTAxVDUGcHHdBlKrsQ2ZgBCCQ
+    - link "ગુજરાતી" [ref=e134] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_Bw8FivvEqC23-V6sy_q9Pm0HJaM%3D&hl=gu&source=homepage&sa=X&ved=0ahUKEwiMg8TbuseTAxVDUGcHHdBlKrsQ2ZgBCCU
+    - link "ಕನ್ನಡ" [ref=e135] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_Bw8FivvEqC23-V6sy_q9Pm0HJaM%3D&hl=kn&source=homepage&sa=X&ved=0ahUKEwiMg8TbuseTAxVDUGcHHdBlKrsQ2ZgBCCY
+    - link "മലയാളം" [ref=e136] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_Bw8FivvEqC23-V6sy_q9Pm0HJaM%3D&hl=ml&source=homepage&sa=X&ved=0ahUKEwiMg8TbuseTAxVDUGcHHdBlKrsQ2ZgBCCc
+    - link "ਪੰਜਾਬੀ" [ref=e137] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_Bw8FivvEqC23-V6sy_q9Pm0HJaM%3D&hl=pa&source=homepage&sa=X&ved=0ahUKEwiMg8TbuseTAxVDUGcHHdBlKrsQ2ZgBCCg
+  - contentinfo [ref=e139]:
+    - generic [ref=e140]: India
+    - generic [ref=e141]:
+      - generic [ref=e142]:
+        - link "Advertising" [ref=e143] [cursor=pointer]:
+          - /url: https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1
+        - link "Business" [ref=e144] [cursor=pointer]:
+          - /url: https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1
+        - link "How Search works" [ref=e145] [cursor=pointer]:
+          - /url: https://google.com/search/howsearchworks/?fg=1
+      - generic [ref=e146]:
+        - link "Privacy" [ref=e147] [cursor=pointer]:
+          - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+        - link "Terms" [ref=e148] [cursor=pointer]:
+          - /url: https://policies.google.com/terms?hl=en-IN&fg=1
+        - button "Settings" [ref=e152] [cursor=pointer]:
+          - generic [ref=e153]: Settings
+```
